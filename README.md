@@ -1,6 +1,6 @@
 # Telecom X — Análisis y modelo de evasión de clientes (churn)
 
-[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Asphelt/Challenge-TelecomX/blob/main/TelecomX_corregido.ipynb)
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Asphelt/telecom-x-churn/blob/main/TelecomX_corregido.ipynb)
 
 Este proyecto analiza por qué los clientes de Telecom X cancelan el servicio (churn) y construye modelos que estiman qué clientes tienen mayor probabilidad de irse.
 
