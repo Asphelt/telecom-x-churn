@@ -28,6 +28,8 @@ Archivo `TelecomX_Data.json` con 7,267 registros y 6 columnas, cuatro de ellas a
 | `internet` | `InternetService`, seguridad, respaldo, protección de dispositivo, soporte, streaming |
 | `account` | `Contract`, `PaperlessBilling`, `PaymentMethod`, `Charges.Monthly`, `Charges.Total` |
 
+Fuente de los datos: reto de Alura Latam, proyecto Telecom X.
+
 ## Cómo ejecutarlo
 
 Requiere Python 3.8 o superior.
